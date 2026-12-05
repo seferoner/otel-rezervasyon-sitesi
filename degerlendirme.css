@@ -1,0 +1,310 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+
+*{
+    margin:0;
+    padding: 0;
+}
+.container{
+    background-color: whitesmoke;
+    
+    background-size: 100% 100%;
+}
+
+.container .navbar{
+    
+    height: 80px;
+    background: rgb(255, 255, 255);
+    border: solid 1px rgb(104, 97, 97);
+    
+}
+
+.navbar .logo{
+    display: inline-block;
+    margin-left: 40px;
+    margin-top: 10px;
+
+    
+}
+
+.navbar .logo a{
+
+    text-decoration: none;
+    font-size: 40px;
+    font-family: b;
+    color: rgb(0, 0, 0);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bold;
+}
+
+.navbar ul{
+    float:right;
+    margin-right: 20px;
+
+}
+.navbar ul li{
+
+    list-style: none;
+    display: inline-block;
+    line-height: 80px;
+    margin: 0 10px;
+    
+}
+.navbar ul li a{
+    text-decoration: none;
+    font-size: 20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: black;
+    
+  
+    
+}
+
+.navbar ul li a.active,
+.navbar ul li a:hover{
+    background-color: rgba(59, 52, 48, 0.116);
+    border-radius: 10px;
+    
+    
+}
+
+.container .center{
+    position:absolute;
+    top: 50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    font-family: sans-serif;
+    user-select: none;
+}
+
+
+.center h1{
+    color:rgb(255, 255, 255);
+    font-size: 70px;
+    font-weight: bold;
+    width: 900px;
+    text-align: center;
+    margin-top: 0px;
+    -webkit-text-stroke: 0.4px rgb(0, 0, 0);
+    
+}
+.center h2{
+    color: rgb(255, 255, 255);
+    font-size: 50px;
+    font-weight: bold;
+    width: 800px;
+    margin-top: 10px;
+    text-align: center;
+    margin-left: 60px;
+    -webkit-text-stroke: 0.5px rgb(0, 0, 0);
+}
+.buttons{
+    margin: 35px 280px;
+}
+.buttons button{
+    height: 50px;
+    width: 150px;
+    font-size: 18px;
+    color: rgb(255, 255, 255);
+    background-color:  rgb(0, 0, 0);
+    border: solid 1px rgb(0, 0, 0);
+    cursor: pointer;
+    outline: none;
+    border-radius: 25px;
+    margin-left: 30px;
+    font-weight: bold;
+    transition: 0s;
+    margin-top: 1px;
+    margin-left: 10px;
+    border: solid 1px white;
+    
+}
+.buttons button a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    padding: 20px 10px;
+}
+
+.buttons button:hover{
+    background: rgb(88, 85, 85);
+    
+
+}
+
+
+.reklam{
+    background-color: rgba(128, 128, 128, 0.623);
+    height: 40px;
+    width: 1920px;
+    position: fixed;
+    right: 0px;
+    top: 913px;
+
+    
+
+
+}
+.sosyal i{
+    font-size: 35px;
+}
+.sosyal a{
+    color: black;
+    text-decoration: none;
+}
+.sosyal  p{
+    position: absolute;
+    font-weight: bold;
+    top: 10px;
+    display: inline-block;
+}
+
+
+
+
+.puan{
+    height: 500px;
+    width: 500px;
+    background-color: rgba(128, 128, 128, 0.623);
+}
+.rating {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center
+}
+
+.rating>input {
+    display: none
+}
+
+.rating>label {
+    position: relative;
+    top: 250px;
+    width: 1em;
+    font-size: 6vw;
+    color: #FFD600;
+    cursor: pointer
+}
+
+.rating>label::before {
+    content: "\2605";
+    position: absolute;
+    opacity: 0
+}
+
+.rating>label:hover:before,
+.rating>label:hover~label:before {
+    opacity: 1 !important
+}
+
+.rating>input:checked~label:before {
+    opacity: 1
+}
+
+.rating:hover>input:checked~label:before {
+    opacity: 0.4
+}
+
+
+
+h1,
+p {
+    text-align: center
+}
+
+h1 {
+    margin-top: 150px
+}
+
+p {
+    font-size: 1.2rem
+}
+
+@media only screen and (max-width: 600px) {
+    h1 {
+        font-size: 14px
+    }
+
+    p {
+        font-size: 12px
+    }
+}
+.puan .bas {
+    position: absolute;
+    bottom: 250px;
+    background-color: black;
+    color:  #FFD600;
+    left: 226px;
+    border: solid 2px black;
+    cursor: pointer;
+}
+.puan h1{
+    position: relative;
+    top: 20px;
+}
+.puan .yaz{
+    position: absolute;
+    left: 45px;
+    bottom: 420px;
+    background-color: white;
+    border: solid 2px black;
+    color: rgb(0, 0, 0);
+    height: 200px;
+    width: 400px;
+    font-weight: bold;
+    font-size: 15px;
+    resize: none;
+}
+
+.hareketli-buton {
+    padding: 10px 20px;
+    background-color: #000000;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    position: absolute;
+    overflow: hidden;
+    transition: all 1s ease;
+    font-weight: bold;
+    top: 450px;
+    rotate: -90deg;
+    left:419px;
+    width: 200px;
+    border: solid 1px white;
+  }
+  
+  .hareketli-buton::before {
+    content: "";
+    position: absolute;
+    background-color: rgba(255, 255, 255, 0.2);
+    top: 50%;
+    left: 50%;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    transform: scaleX(0);
+    transition: all 2s ease;
+    pointer-events: none;
+  }
+  
+  .hareketli-buton:hover::before {
+    transform: scaleX(1);
+  }
+  
+  .hareketli-buton:hover {
+    color: #000000;
+    background-color: #fff;
+    font-weight: bold;
+  }
+.puan .tıkla1    {
+    position: absolute;
+    left: 200px;
+    background-color: black;
+    color: #FFD600;
+    height: 50px;
+    width: 100px;
+    bottom: 240px;
+  }
