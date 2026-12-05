@@ -57,7 +57,7 @@ if (!isset($_SESSION['user_id'])) {
              
              <li><a href="oyunlar.html" id="limitedLink" class="button-link" target="_blank"><i class='bx bxs-gift bx-tada' ></i></a></li>
              
-             <li><a href="login.php"><i class='bx bxs-user'><?php echo $_SESSION['username']; ?></i></a></li>
+             <li><a href="login.php"><i class='bx bxs-user'><?php echo htmlspecialchars($_SESSION['username'], ENT_QUOTES, 'UTF-8'); ?></i></a></li>
              <li><a href="cart.html">   
                 <i class='bx bxs-cart' ></i>
                 
@@ -66,7 +66,7 @@ if (!isset($_SESSION['user_id'])) {
             </ul>
          </div>
     <div class="containerr">
-        <h2>Hoş Geldiniz, <?php echo $_SESSION['username']; ?>!</h2>
+        <h2>Hoş Geldiniz, <?php echo htmlspecialchars($_SESSION['username'], ENT_QUOTES, 'UTF-8'); ?>!</h2>
         <p>Başarıyla giriş yaptınız.</p>
         <a href="anasayfa.php">Anasayfa </a>
         <a href="logout.php">Çıkış Yap</a>

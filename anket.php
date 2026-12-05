@@ -3,7 +3,7 @@
 <?php
     $bg_color = "#07c123";
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
-    $name = $_POST["name"];
+    $name = htmlspecialchars($_POST["name"] ?? "", ENT_QUOTES, "UTF-8");
     echo "Sitemiz ile ilgili yapmış olduğunuz yorum:<br> <br><div style='font-weight: bold;'>$name</div> ";
     echo "<div style='color: black; text-align: center; font-weight: bold;'>DEĞERLENDİRMENİZ BAŞARILI.</div>";
 

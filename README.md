@@ -1,4 +1,4 @@
-# Otel Rezervasyon Sitesi
+# 0 Yapay Zeka ile Yapılmış Otel Rezervasyon Sistemi 2022
 
 HTML, CSS, JavaScript ve PHP ile hazırlanmış otel tanıtım ve rezervasyon sitesi.
 
